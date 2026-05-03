@@ -1,0 +1,4 @@
+RESULTADOS DE RENDIMIENTO
+n: 100 | x: 2
+Tiempo Generacion: 0 us
+Tiempo Evaluacion: 0 us

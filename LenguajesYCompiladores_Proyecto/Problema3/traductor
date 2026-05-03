@@ -1,0 +1,21 @@
+// Prueba del traductor
+#include <stdio.h>
+
+entero principal() {
+    entero x = 10;
+    entero y = 20;
+    entero suma;
+    
+    si (x > y) {
+        printf("x es mayor");
+    } sino {
+        suma = x + y;
+        printf("La suma es: %d", suma);
+    }
+    
+    para (entero i = 0; i < 5; i++) {
+        printf("i = %d", i);
+    }
+    
+    regresar 0;
+}
